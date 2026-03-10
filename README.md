@@ -1,7 +1,7 @@
 # Early Multi-Disease Risk Prediction via Generative Interpretable Models
 
-**UROP Project ID:** UR2526DSBS968
-**Mentor:** Dr. Ragupathi T., Data Science and Business Systems
+**UROP Project ID:** UR2526DSBS968<br>
+**Mentor:** Dr. Ragupathi T., Data Science and Business Systems<br>
 **Project Status:** ONGOING
 
 ## Problem Statement & Motivation
